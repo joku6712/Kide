@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b32b1">
+  <title>Haalarinkastajaiset Lippu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="ticket-app">
+    <header class="topbar">
+      <a class="back" href="#" aria-label="Takaisin">‹</a>
+      <h1>Haalarinkastajaiset Lippu</h1>
+    </header>
+
+    <section class="hero" aria-label="Tapahtuman kuva">
+      <div class="hero-shade"></div>
+      <div class="hero-details">
+        <h2>Haalarinkastajaiset Lippu</h2>
+        <div class="ticket-meta">
+          <span>5,00 €</span>
+          <span>Niklas Lukin</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="used-status" aria-live="polite">
+      <span>TICKET HAS BEEN USED</span>
+    </section>
+
+    <section class="content">
+      <h3>Actions</h3>
+      <div class="actions">
+        <button class="action-button" type="button" id="sendTicket">
+          <span class="action-icon" aria-hidden="true">✉</span> Send ticket
+        </button>
+        <button class="action-button" type="button" id="addCalendar">
+          <span class="action-icon calendar-icon" aria-hidden="true">▣</span> Add to calendar
+        </button>
+        <button class="action-button" type="button" id="descriptionToggle" aria-expanded="false">
+          <span class="info-icon" aria-hidden="true">i</span> Show description
+        </button>
+      </div>
+      <p class="description" id="description" hidden>
+        Haalarinkastajaiset-tapahtuman pääsylippu.
+      </p>
+
+      <div class="event">
+        <h3>Event</h3>
+        <a href="#" class="event-link">Haalarinkastajaiset</a>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
